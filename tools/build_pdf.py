@@ -2,7 +2,7 @@
 """Build a single, print-ready PDF out of this Markdown handout.
 
 Usage:
-    python tools/build_pdf.py                 # full book -> dist/kajola-geology-mineral-resources-nigeria.pdf
+    python tools/build_pdf.py                 # full book -> ./kajola-geology-mineral-resources-nigeria.pdf
     python tools/build_pdf.py --limit 6       # smoke test: cover + contents + 6 chapters
     python tools/build_pdf.py --no-cache      # rebuild the resized-image cache
     python tools/build_pdf.py -o out.pdf      # custom output path
@@ -43,7 +43,7 @@ except ImportError as exc:  # pragma: no cover
     )
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT_DEFAULT = ROOT / "dist" / "kajola-geology-mineral-resources-nigeria.pdf"
+OUT_DEFAULT = ROOT / "kajola-geology-mineral-resources-nigeria.pdf"
 CACHE_DIR = Path(tempfile.gettempdir()) / "kajola-pdf-imgcache"
 
 FONT_DIR = Path("/usr/share/fonts/truetype/dejavu")

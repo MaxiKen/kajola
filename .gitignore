@@ -1,4 +1,5 @@
-# Generated output (rebuild with: python tools/build_pdf.py)
+# Scratch build output (the tracked PDF at the repo root is the deliverable;
+# regenerate it with: python tools/build_pdf.py)
 /dist/
 
 # Python
